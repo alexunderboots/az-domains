@@ -467,6 +467,9 @@ theaudiodb.com
   tospotify.com
   spotifycdn.com
 
+# Stock ####################################
+  magnific.com
+
 # XXX ####################################
 #pornhub.com
 #pornhub.org
