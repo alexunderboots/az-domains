@@ -196,6 +196,7 @@ cdn.powershellgallery.com
   logiwebconnect.com
   t-assets.net
 # ####################################
+  scrypted.app
   4pda.to
   canon.com
   cd4o.com
