@@ -473,7 +473,8 @@ theaudiodb.com
 #pornhub.com
 #pornhub.org
 #phncdn.com
-xcadr.online
+  xcadr.online
+  xcadr.club
 
 canva.com
 kaleido.ai
