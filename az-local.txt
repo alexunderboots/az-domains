@@ -70,6 +70,9 @@ unifi.itstroy.pro
   support.dlink.com
   xpenology.tech
 
+# ILDAR ####################################
+  megaros.ru
+
 # spotify ####################################
   spotify.com
   tospotify.com
